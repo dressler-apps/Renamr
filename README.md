@@ -10,6 +10,8 @@ Programm für den Mac: benennt Dateien nach Vorlagen um – mit Datum, Kamera, O
 
 
 
+![Renamr](docs/img/app.png)
+
 ## Support
 
 [Frage stellen](https://github.com/dressler-apps/Renamr/discussions/new?category=q-a) · [Fehler melden](https://github.com/dressler-apps/Renamr/issues/new?template=1-bug.yml) · [Wunsch äußern](https://github.com/dressler-apps/Renamr/issues/new?template=2-feature.yml)
