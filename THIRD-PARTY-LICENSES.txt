@@ -1,0 +1,4 @@
+Renamr – Fremdlizenzen
+
+Renamr enthält keine Bestandteile anderer Hersteller.
+Ortsnamen: © OpenStreetMap-Mitwirkende (ODbL), Abfrage über Nominatim.

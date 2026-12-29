@@ -1,0 +1,21 @@
+name: "🐞 Fehler melden"
+description: "Etwas funktioniert nicht wie erwartet"
+labels: [bug]
+body:
+  - type: markdown
+    attributes: { value: "Bitte keine privaten Daten oder Zugangsdaten mitschicken – alles hier ist öffentlich lesbar." }
+  - type: input
+    id: version
+    attributes: { label: "Renamr-Version", placeholder: "2.10" }
+    validations: { required: true }
+  - type: input
+    id: system
+    attributes: { label: "System", placeholder: "macOS 27" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "Was ist passiert?", description: "Mit Schritten zum Nachstellen" }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: "Was hättest Du erwartet?" }

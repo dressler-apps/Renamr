@@ -1,0 +1,11 @@
+name: "💡 Wunsch / Idee"
+description: "Neue Funktion oder Verbesserung"
+labels: [enhancement]
+body:
+  - type: textarea
+    id: wish
+    attributes: { label: "Was wünschst Du Dir?" }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: "Wofür brauchst Du es?" }

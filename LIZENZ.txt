@@ -1,0 +1,29 @@
+Renamr – Lizenz
+
+Copyright (c) 2026 dressler-apps. Alle Rechte vorbehalten.
+https://dressler-apps.github.io/Renamr/
+
+Renamr wird kostenlos zur Verfügung gestellt.
+
+Erlaubt ist:
+  - die Nutzung, privat wie beruflich, auf beliebig vielen eigenen Rechnern;
+  - die Weitergabe an andere, sofern sie kostenlos und unverändert erfolgt
+    (vollständiges Programmpaket).
+
+Nicht erlaubt ist:
+  - Renamr zu verkaufen, zu vermieten oder gegen Entgelt weiterzugeben;
+  - das Programm zu verändern, zu dekompilieren oder zurückzuentwickeln, soweit
+    das Gesetz oder die Lizenzen der Fremdbestandteile dies nicht gestatten.
+
+Haftung
+Renamr wird unentgeltlich überlassen. Gehaftet wird nur für Vorsatz und grobe
+Fahrlässigkeit, nach dem Produkthaftungsgesetz sowie bei Verletzung von Leben,
+Körper oder Gesundheit. Eine darüber hinausgehende Gewährleistung oder Haftung,
+insbesondere für Datenverlust, besteht nicht.
+
+Datenschutz
+Renamr hat kein Konto und keine Statistik. Für Ortsnamen werden die Koordinaten eines Fotos an OpenStreetMap (Nominatim) oder Apple übertragen. Nur wenn ein eigener Anthropic-API-Schlüssel hinterlegt ist, gehen Angaben zu den Dateien für Vorschläge an Anthropic.
+
+Software anderer Hersteller
+Bestandteile anderer Hersteller stehen unter ihren eigenen Lizenzen
+(THIRD-PARTY-LICENSES.txt). Diese gehen den Regelungen oben vor.

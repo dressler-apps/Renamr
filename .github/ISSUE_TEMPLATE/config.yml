@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "❓ Frage stellen"
+    url: https://github.com/dressler-apps/Renamr/discussions/new?category=q-a
+    about: "Fragen zur Installation und Bedienung"
+  - name: "📖 Anleitung"
+    url: https://dressler-apps.github.io/Renamr/
+    about: "Quick Guide und Anleitung"
